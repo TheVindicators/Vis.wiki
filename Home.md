@@ -9,16 +9,20 @@ Add-on features:
 - User can open a second window in the program to compare different models and antenna placement
 - User can click on antennas to view RF transmission and reception data
 
-Team Roles:
-- Christian Evans - Antenna placement and manipulation
+Team Roles:  
+Christian Evans  
+ - Antenna placement and manipulation
  - RF visualiztion
  - YouTube videos
-- David Lohle - Data manipulation (inputs/outputs)
+David Lohle  
+ - Data manipulation (inputs/outputs)
  - Back-end application processing
  - GitHub technical requirements and optimization
-- Nitin Garg - User control
+Nitin Garg  
+ - User control
  - Model comparison
  - Landing page updates and optimization
-- Joshua Waney - Application interface
+Joshua Waney  
+ - Application interface
  - Additional model generation
  - Readme accompanying documentation
