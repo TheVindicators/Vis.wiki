@@ -4,6 +4,7 @@
 * Create a virtualenv named 'venv' in the Vis directory `virtualenv venv`
 * Activate virtualenv `. venv/bin/activate`
 * Install requirements `pip install -r requirements.txt`
-* manage.py runserver
+* Rename config_sample.py to config.py
+* `manage.py runserver`
 
 Viola.
