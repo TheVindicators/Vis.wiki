@@ -1,0 +1,7 @@
+- Clone the repository onto your system
+- Navigate to the folder location of the repo
+- Follow the steps listed in the "How to Install & Deploy" to set up a local server to run the software
+- Using a private browsing tab during each run you will be able to refresh the state of the program
+- For documentation regarding our rendering framework used, you can check out https://threejs.org/docs/
+- Any other inquiries can be fielded to us at our public Ryver channel: https://cseub.ryver.com/index.html#forums/1162057/chat
+- Feel free to tag us on anything or comment in the repo to make sure we see your questions!
