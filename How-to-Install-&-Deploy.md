@@ -5,6 +5,6 @@
 * Activate virtualenv `. venv/bin/activate` (`venv\Scripts\activate` on Windoze)
 * Install requirements `pip install -r requirements.txt`
 * Rename config_sample.py to config.py
-* `manage.py runserver`
+* `manage.py runserver` or `python manage.py runserver`
 
 Viola.
