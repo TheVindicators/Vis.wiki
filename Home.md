@@ -16,20 +16,19 @@ Team Roles:
 
 Christian Evans  
  - Antenna placement and manipulation
- - RF visualiztion
+ - Model importing and coordinate conversion
  - YouTube videos  
 
 David Lohle  
- - Data manipulation (inputs/outputs)
  - Back-end application processing
+ - Server save states and file conversion
  - GitHub technical requirements and optimization  
 
 Nitin Garg  
- - User control
- - Model comparison
+ - User control and antenna snapping
  - Landing page updates and optimization  
 
 Joshua Waney  
- - Application interface
- - Additional model generation
+ - Wireframe generation
+ - Antenna file inputs/outputs
  - Readme accompanying documentation
